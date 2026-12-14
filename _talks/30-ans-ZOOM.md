@@ -1,11 +1,11 @@
 ---
 title: "30 ans du ZOOM (CCSTI Laval)"
 collection: talks
-type: "Talk"
+type: "Médiation grand public"
 permalink: /talks/30-ans-ZOOM
-venue:
+venue: ZOOM CCSTI
 date: 2026-06-19
-location:
+location: Laval, France
 ---
 
 J'ai eu le plaisir d'être invité par le ZOOM, le centre de culture scientifique, technique et industrielle de Laval, afin de participer à une animation avec la [Compagnie Synapse](https://compagnie-synapse.com/).
