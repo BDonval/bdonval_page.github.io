@@ -65,19 +65,19 @@ Compétences
   * Outils pour la création de supports
 * Certification Pix
 
-Publications
+Communications
 ======
   <ul>{% for post in site.publications reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Talks
+Médiation scientifique
 ======
   <ul>{% for post in site.talks reversed %}
     {% include archive-single-talk-cv.html  %}
   {% endfor %}</ul>
   
-Teaching
+Enseignements
 ======
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
